@@ -1,0 +1,5 @@
+.codex
+
+# Model checkpoints are generated artifacts and are too large for normal GitHub pushes.
+*.pth
+.venv/

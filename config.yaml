@@ -1,0 +1,34 @@
+project_name: eye_diseases_dissertation
+seed: 42
+
+paths:
+  raw_data_dir: data/raw/eyes_disease/dataset
+  processed_data_dir: data/processed
+  metadata_dir: data/metadata
+  outputs_dir: outputs
+  models_dir: outputs/models
+  results_dir: outputs/results
+  figures_dir: outputs/figures
+  logs_dir: outputs/logs
+
+dataset:
+  image_size: 224
+  batch_size: 32
+  num_workers: 2
+  train_split: 0.70
+  val_split: 0.15
+  test_split: 0.15
+
+training:
+  epochs: 10
+  learning_rate: 0.0001
+  weight_decay: 0.00001
+  early_stopping_patience: 3
+
+models:
+  names:
+    - custom_cnn
+    - vgg16
+    - resnet50
+    - efficientnet
+    - densenet121

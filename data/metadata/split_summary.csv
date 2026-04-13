@@ -1,0 +1,13 @@
+split,class_name,count
+train,cataract,726
+val,cataract,156
+test,cataract,156
+train,diabetic_retinopathy,768
+val,diabetic_retinopathy,165
+test,diabetic_retinopathy,165
+train,glaucoma,704
+val,glaucoma,151
+test,glaucoma,152
+train,normal,751
+val,normal,161
+test,normal,162
